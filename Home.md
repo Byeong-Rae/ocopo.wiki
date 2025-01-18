@@ -1,4 +1,7 @@
 Welcome to the ocopo wiki!
 
+<img src="https://i9.ytimg.com/vi_webp/3E3i2eJidVA/mq2.webp?sqp=CJjTrLwG&rs=AOn4CLC_cjNQ8--oVRL3Gsh-nqL1_PW_vg">
+
+
 [첫번째 윤호](https://youtu.be/fpZkVWryypo)
 
