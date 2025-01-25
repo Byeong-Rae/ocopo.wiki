@@ -11,7 +11,7 @@ Welcome to the ocopo wiki!
 <br><br>
 <a href="https://github.com/Byeong-Rae/ocopo/wiki/%EC%87%BC%EC%B8%A0-%EC%98%81%EC%83%81">쇼츠(Shorts) 영상</a>
 <br><br><br><br>
-<a href="https://github.com/Byeong-Rae/ocopo/wiki/%EB%8B%B5%EC%8B%AD%EB%A6%AC-%EA%B0%80%EC%A1%B1">* 광주 가족 동영상</a>
+<a href="https://github.com/Byeong-Rae/ocopo/wiki/%EA%B4%91%EC%A3%BC-%EA%B0%80%EC%A1%B1">* 광주 가족 동영상</a>
 <br><br>
 <a href="https://github.com/Byeong-Rae/ocopo/wiki/%EB%8B%B5%EC%8B%AD%EB%A6%AC-%EA%B0%80%EC%A1%B1">* 처가 가족 동영상</a>
 <br><br>
